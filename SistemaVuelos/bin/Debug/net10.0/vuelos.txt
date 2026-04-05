@@ -1,0 +1,9 @@
+Quito,Guayaquil,80
+Quito,Cuenca,120
+Guayaquil,Cuenca,90
+Guayaquil,Manta,70
+Cuenca,Loja,110
+Loja,Quito,200
+Manta,Quito,150
+Guayaquil,Quito,80
+Cuenca,Guayaquil,90
